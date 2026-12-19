@@ -2,6 +2,15 @@
 
 为 macOS 版 ChatGPT 中的 Codex 对话添加输入框上方的用量状态栏。此项目为非官方工具。
 
+## 界面预览
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/preview-dark.png">
+  <img src="./docs/preview-light.png" width="760" alt="输入框上方的 CodexMeter 状态栏显示平均速度 38.6 TPS、上下文占用 31.8%、输入输出量、缓存命中率 98% 和本轮耗时">
+</picture>
+
+状态栏由插件实际渲染，输入框和用量数据为示例。将鼠标悬停在状态栏上可查看各项指标的计算方式。
+
 ## 安装
 
 适用于 Apple Silicon Mac。需要位于 `/Applications/ChatGPT.app` 的客户端、Xcode 命令行工具、Python 3 和 Homebrew Node.js 24（`/opt/homebrew/bin/node`）。脚本依赖客户端的页面结构和本地日志格式，更新客户端后可能需要适配。
